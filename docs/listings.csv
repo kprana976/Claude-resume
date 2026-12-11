@@ -1,5 +1,7 @@
 id,source,title,company,location,country,posted_date,first_seen,last_seen,salary_min,salary_max,url,status,notes
-job_bank_canada:7c5ea2a51413a22a,job_bank_canada,mechanical engineer,,,CA,2026-12-09,2026-12-10,2026-12-10,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50891251,New,
+job_bank_canada:da27b83beba122a5,job_bank_canada,mechanical engineering lead,,,CA,2026-12-10,2026-12-11,2026-12-11,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50899697,New,
+job_bank_canada:3801811b9c3334ce,job_bank_canada,mechanical engineer,,,CA,2026-12-10,2026-12-11,2026-12-11,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50896384,New,
+job_bank_canada:7c5ea2a51413a22a,job_bank_canada,mechanical engineer,,,CA,2026-12-09,2026-12-10,2026-12-11,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50891251,New,
 job_bank_canada:34335b2718e38578,job_bank_canada,mechanical engineering technologist,,,CA,2026-12-09,2026-12-10,2026-12-10,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50892268,New,
 job_bank_canada:61dd408ffdae3aa0,job_bank_canada,automation technician,,,CA,2026-12-09,2026-12-10,2026-12-10,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50892261,New,
 job_bank_canada:d846426318b3710f,job_bank_canada,cryogenics engineer,,,CA,2026-12-08,2026-12-09,2026-12-10,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50887086,New,
