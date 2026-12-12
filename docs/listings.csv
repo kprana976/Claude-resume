@@ -1,6 +1,11 @@
 id,source,title,company,location,country,posted_date,first_seen,last_seen,salary_min,salary_max,url,status,notes
-job_bank_canada:da27b83beba122a5,job_bank_canada,mechanical engineering lead,,,CA,2026-12-10,2026-12-11,2026-12-11,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50899697,New,
-job_bank_canada:3801811b9c3334ce,job_bank_canada,mechanical engineer,,,CA,2026-12-10,2026-12-11,2026-12-11,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50896384,New,
+job_bank_canada:16222c8245ff745b,job_bank_canada,mechanical engineer,,,CA,2026-12-11,2026-12-12,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50903340,New,
+job_bank_canada:b04e4f6a3b959cfb,job_bank_canada,mechanical engineer,,,CA,2026-12-11,2026-12-12,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50901489,New,
+job_bank_canada:323be6d94a067d1d,job_bank_canada,"mechanical engineer, projects",,,CA,2026-12-10,2026-12-12,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50900065,New,
+job_bank_canada:389de7e2eb4636ea,job_bank_canada,robotics servicing technician,,,CA,2026-12-11,2026-12-12,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50901334,New,
+job_bank_canada:482ef81ae44e23a1,job_bank_canada,drone technician,,,CA,2026-12-11,2026-12-12,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50901235,New,
+job_bank_canada:da27b83beba122a5,job_bank_canada,mechanical engineering lead,,,CA,2026-12-10,2026-12-11,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50899697,New,
+job_bank_canada:3801811b9c3334ce,job_bank_canada,mechanical engineer,,,CA,2026-12-10,2026-12-11,2026-12-12,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50896384,New,
 job_bank_canada:7c5ea2a51413a22a,job_bank_canada,mechanical engineer,,,CA,2026-12-09,2026-12-10,2026-12-11,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50891251,New,
 job_bank_canada:34335b2718e38578,job_bank_canada,mechanical engineering technologist,,,CA,2026-12-09,2026-12-10,2026-12-10,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50892268,New,
 job_bank_canada:61dd408ffdae3aa0,job_bank_canada,automation technician,,,CA,2026-12-09,2026-12-10,2026-12-10,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50892261,New,
