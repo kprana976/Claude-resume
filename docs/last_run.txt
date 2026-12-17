@@ -1,3 +1,3 @@
-2026-12-16T20:56:02.417321+00:00
-total_listings=586
-fetched_this_run=11
+2026-12-17T05:23:51.151037+00:00
+total_listings=589
+fetched_this_run=13
