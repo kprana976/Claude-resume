@@ -1,6 +1,8 @@
 id,source,title,company,location,country,posted_date,first_seen,last_seen,salary_min,salary_max,url,status,notes
 job_bank_canada:37a8b0a5781f7d59,job_bank_canada,drone technician,,,CA,2026-12-25,2026-12-26,2026-12-26,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50992627,New,
 job_bank_canada:4be41d83c6e0cce6,job_bank_canada,mechanical engineering equipment designer,,,CA,2026-12-25,2026-12-26,2026-12-26,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50989278,New,
+job_bank_canada:00946ab47c97938f,job_bank_canada,aeronautical technologist,,,CA,2026-12-25,2026-12-26,2026-12-26,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50994146,New,
+job_bank_canada:ab67510947a2cc94,job_bank_canada,"heating, ventilation and air conditioning (HVAC) systems specialist",,,CA,2026-12-24,2026-12-26,2026-12-26,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50994298,New,
 job_bank_canada:969d78aa51ae1f87,job_bank_canada,"technologist, HVAC (heating, ventilation and air conditioning)",,,CA,2026-12-24,2026-12-25,2026-12-26,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50987827,New,
 job_bank_canada:5eba083870514e18,job_bank_canada,aerospace engineering technologist,,,CA,2026-12-23,2026-12-25,2026-12-26,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50985426,New,
 job_bank_canada:af64b96c1ce22a78,job_bank_canada,mechanical design engineer,,,CA,2026-12-23,2026-12-24,2026-12-25,,,https://www.jobbank.gc.ca/jobsearch/jobposting/50983046,New,
