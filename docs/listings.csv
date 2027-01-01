@@ -1,4 +1,6 @@
 id,source,title,company,location,country,posted_date,first_seen,last_seen,salary_min,salary_max,url,status,notes
+job_bank_canada:3218824a6c4b8964,job_bank_canada,bridge engineer,,,CA,2026-12-30,2027-01-01,2027-01-01,,,https://www.jobbank.gc.ca/jobsearch/jobposting/51016125,New,
+job_bank_canada:01c687b7ba1611f9,job_bank_canada,mechanical design engineer,,,CA,2026-12-30,2027-01-01,2027-01-01,,,https://www.jobbank.gc.ca/jobsearch/jobposting/51015936,New,
 job_bank_canada:a45981b25de6949e,job_bank_canada,"heating, ventilation and air conditioning (HVAC) technician",,,CA,2026-12-31,2026-12-31,2026-12-31,,,https://www.jobbank.gc.ca/jobsearch/jobposting/51017900,New,
 job_bank_canada:ae728cff626da40d,job_bank_canada,mechanical engineering technician,,,CA,2026-12-31,2026-12-31,2026-12-31,,,https://www.jobbank.gc.ca/jobsearch/jobposting/51017259,New,
 job_bank_canada:114ae17694726663,job_bank_canada,"heating, ventilation and air conditioning (HVAC) technician",,,CA,2026-12-31,2026-12-31,2026-12-31,,,https://www.jobbank.gc.ca/jobsearch/jobposting/51017012,New,
